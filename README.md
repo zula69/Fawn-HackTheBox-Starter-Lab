@@ -28,23 +28,31 @@ The objective of the Fawn lab is to introduce basic FTP enumeration and access t
 ## Steps
 
 ### Step 1 -connet to the HTB network via openvpn
-![vpn](https://github.com/user-attachments/assets/1eb795e9-5ab7-4732-811c-2b81d0296ac6)
+![vpn](https://github.com/user-attachments/assets/07edb74a-f40a-4b18-9cd5-a7561dc1fb5c)
 
+### Step 2 -verify connectivity
+![ping](https://github.com/user-attachments/assets/d0e6591f-17d0-49c0-86e9-9cb53fec5094)
 
-### Step 2-verify connectivity
-![ping](https://github.com/user-attachments/assets/7cf3a81c-498f-4005-8bf1-66be714f3b4a)
+### Step 3 -Enumerate the Target
+![nmap](https://github.com/user-attachments/assets/22aa3451-78c9-452b-b51f-1786c4523c57)
 
-### Step 3-Enumerate the Target
-![nmap](https://github.com/user-attachments/assets/2ed55376-7f11-4988-a2d3-ceaf85a3a087)
+### step 4 -Verify the status of the ftp
+![Verifying FTP](https://github.com/user-attachments/assets/87b9e655-518c-4c1f-bc8e-31baaf3d33f7)
 
-### step 4-Exploit Telnet
-![telnet](https://github.com/user-attachments/assets/e91f25dd-4ba6-473f-a580-eaf8e65274bc)
-![telnet2](https://github.com/user-attachments/assets/4ea2ef91-993b-46ff-b7bc-fc5dd8623a7b)
-- someimes, due to the configuration mistakes, some important accounts can be left with blanks passwords. So we can try some typical names such as admin, root, administrator etc.
+### Step 5-Connect to ftp 
+![connect to ftp](https://github.com/user-attachments/assets/a4323a84-03ae-4910-ba95-364c812773b2)
 
+### step 6-Login to ftp
+![login to ftp](https://github.com/user-attachments/assets/94112694-9575-4ddd-8cf5-b98c101f5451)
 
-### Step 5-Capture the flag
-![flag](https://github.com/user-attachments/assets/2cd94e9f-299e-40ea-abc4-275d8329506a)
+- A typical misconfiguration for running ftp services allows an anonymous account to access the service like any other authenticated user. So i used the anonymous as the username here.
 
+### step 7-List and access the files
+![Accessing the files](https://github.com/user-attachments/assets/99455a5b-0f66-4ddb-a353-17ae1298d06d)
 
+### Step 8-Download the file
+![downloading the file](https://github.com/user-attachments/assets/bbb651a9-5e51-4f8e-b80d-cde355e39beb)
+
+### step 8-Read the flag.txt
+![cat](https://github.com/user-attachments/assets/fe93bc7c-a64d-46f2-91a4-8b7377ed3873)
 
